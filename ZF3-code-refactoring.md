@@ -21,7 +21,7 @@ Here we report the list of ZF2 components to be refactored with the new [zend-se
 - [x] zendframework/zend-modulemanager [PR #13](https://github.com/zendframework/zend-modulemanager/pull/13), [PR #12](https://github.com/zendframework/zend-modulemanager/pull/12)
 - [x] zendframework/zend-mvc [PR #36](https://github.com/zendframework/zend-mvc/pull/36), [PR #31](https://github.com/zendframework/zend-mvc/pull/31)
 - [x] zendframework/zend-navigation, [PR #5](https://github.com/zendframework/zend-navigation/pull/5)
-- [x] zendframework/zend-paginator, [PR #4](https://github.com/zendframework/zend-paginator/pull/4)
+- [x] zendframework/zend-paginator, [PR #8](https://github.com/zendframework/zend-paginator/pull/8)
 - [ ] zendframework/zend-permissions-acl
 - [x] zendframework/zend-serializer, [PR #2](https://github.com/zendframework/zend-serializer/pull/2)
 - [ ] zendframework/zend-session
