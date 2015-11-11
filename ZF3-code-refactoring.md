@@ -5,7 +5,7 @@ Here we report the list of ZF2 components to be refactored with the new [zend-se
 - [x] zendframework/zend-barcode, [PR #12](https://github.com/zendframework/zend-barcode/pull/12)
 - [x] zendframework/zend-cache, [PR #22](https://github.com/zendframework/zend-cache/pull/22)
 - [ ] zendframework/zend-code, WIP by [@ezimuel](https://github.com/ezimuel)
-- [ ] zendframework/zend-config, [PR #8](https://github.com/zendframework/zend-config/pull/8)
+- [x] zendframework/zend-config, [PR #8](https://github.com/zendframework/zend-config/pull/8)
 - [x] zendframework/zend-crypt, [PR #4](https://github.com/zendframework/zend-crypt/pull/4) removed the usage of zend-servicemanager
 - [ ] zendframework/zend-db
 - [ ] zendframework/zend-di
