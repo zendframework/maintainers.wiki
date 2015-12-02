@@ -7,8 +7,8 @@ Here we report the list of ZF2 components to be refactored with the new [zend-se
 - [x] zendframework/zend-code, [PR #20](https://github.com/zendframework/zend-code/pull/20)
 - [x] zendframework/zend-config, [PR #8](https://github.com/zendframework/zend-config/pull/8)
 - [x] zendframework/zend-crypt, [PR #4](https://github.com/zendframework/zend-crypt/pull/4) removed the usage of zend-servicemanager
-- [ ] zendframework/zend-db, (WIP) by Enrico
-- [ ] zendframework/zend-di
+- [ ] zendframework/zend-db, [PR #53](https://github.com/zendframework/zend-db/pull/53)
+- [ ] zendframework/zend-di, (WIP) by Enrico
 - [ ] zendframework/zend-feed
 - [ ] zendframework/zend-file
 - [ ] zendframework/zend-filter
