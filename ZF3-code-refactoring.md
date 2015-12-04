@@ -28,5 +28,5 @@ Here we report the list of ZF2 components to be refactored with the new [zend-se
 - [ ] zendframework/zend-tag
 - [ ] zendframework/zend-test
 - [ ] zendframework/zend-text
-- [ ] zendframework/zend-validator
+- [ ] zendframework/zend-validator, WIP by Enrico
 - [x] zendframework/zend-view, [PR #17](https://github.com/zendframework/zend-view/pull/17), [PR #15](https://github.com/zendframework/zend-view/pull/15)
