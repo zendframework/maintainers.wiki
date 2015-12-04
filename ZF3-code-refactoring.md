@@ -24,7 +24,7 @@ Here we report the list of ZF2 components to be refactored with the new [zend-se
 - [x] zendframework/zend-paginator, [PR #8](https://github.com/zendframework/zend-paginator/pull/8)
 - [ ] zendframework/zend-permissions-acl
 - [x] zendframework/zend-serializer, [PR #2](https://github.com/zendframework/zend-serializer/pull/2)
-- [ ] zendframework/zend-session
+- [ ] zendframework/zend-session, WIP by Enrico
 - [ ] zendframework/zend-tag
 - [ ] zendframework/zend-test
 - [ ] zendframework/zend-text
