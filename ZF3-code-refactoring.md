@@ -15,7 +15,7 @@ Here we report the list of ZF2 components to be refactored with the new [zend-se
 - [ ] zendframework/zend-form
 - [x] zendframework/zend-i18n, [PR #12](https://github.com/zendframework/zend-i18n/pull/12)
 - [ ] zendframework/zend-inputfilter
-- [ ] zendframework/zend-log
+- [ ] zendframework/zend-log [PR #14](https://github.com/zendframework/zend-log/pull/14)
 - [ ] zendframework/zend-mail
 - [x] zendframework/zend-math [PR #5](https://github.com/zendframework/zend-math/pull/5) removed the usage of zend-servicemanager
 - [x] zendframework/zend-modulemanager [PR #13](https://github.com/zendframework/zend-modulemanager/pull/13), [PR #12](https://github.com/zendframework/zend-modulemanager/pull/12)
