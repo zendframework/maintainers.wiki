@@ -25,7 +25,7 @@ Here we report the list of ZF2 components to be refactored with the new [zend-se
 - [ ] zendframework/zend-permissions-acl
 - [x] zendframework/zend-serializer, [PR #2](https://github.com/zendframework/zend-serializer/pull/2)
 - [ ] zendframework/zend-session, WIP by Enrico
-- [ ] zendframework/zend-tag
+- [ ] zendframework/zend-tag [PR #3](https://github.com/zendframework/zend-tag/pull/3)
 - [ ] zendframework/zend-test
 - [ ] zendframework/zend-text
 - [ ] zendframework/zend-validator, WIP by Enrico
