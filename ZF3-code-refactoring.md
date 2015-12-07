@@ -12,7 +12,7 @@ Here we report the list of ZF2 components to be refactored with the new [zend-se
 - [ ] zendframework/zend-feed, [PR #17](https://github.com/zendframework/zend-feed/pull/17)
 - [ ] zendframework/zend-file, WIP by Enrico
 - [ ] zendframework/zend-filter [PR #15](https://github.com/zendframework/zend-filter/pull/15)
-- [ ] zendframework/zend-form
+- [ ] zendframework/zend-form, WIP by Enrico
 - [x] zendframework/zend-i18n, [PR #12](https://github.com/zendframework/zend-i18n/pull/12)
 - [ ] zendframework/zend-inputfilter
 - [ ] zendframework/zend-log [PR #14](https://github.com/zendframework/zend-log/pull/14)
