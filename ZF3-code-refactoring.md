@@ -22,7 +22,7 @@ Here we report the list of ZF2 components to be refactored with the new [zend-se
 - [x] zendframework/zend-mvc [PR #36](https://github.com/zendframework/zend-mvc/pull/36), [PR #31](https://github.com/zendframework/zend-mvc/pull/31)
 - [x] zendframework/zend-navigation, [PR #5](https://github.com/zendframework/zend-navigation/pull/5)
 - [x] zendframework/zend-paginator, [PR #8](https://github.com/zendframework/zend-paginator/pull/8)
-- [ ] zendframework/zend-permissions-acl, [PR #7](https://github.com/zendframework/zend-permissions-acl/pull/7)
+- [x] zendframework/zend-permissions-acl, [PR #7](https://github.com/zendframework/zend-permissions-acl/pull/7)
 - [x] zendframework/zend-serializer, [PR #2](https://github.com/zendframework/zend-serializer/pull/2)
 - [x] zendframework/zend-session, fixed the [PR #8](https://github.com/zendframework/zend-session/pull/8) of [@kynx](https://github.com/kynx)
 - [ ] zendframework/zend-tag [PR #3](https://github.com/zendframework/zend-tag/pull/3)
