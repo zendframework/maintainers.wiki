@@ -27,6 +27,6 @@ Here we report the list of ZF2 components to be refactored with the new [zend-se
 - [x] zendframework/zend-session, fixed the [PR #8](https://github.com/zendframework/zend-session/pull/8) of [@kynx](https://github.com/kynx)
 - [x] zendframework/zend-tag [PR #3](https://github.com/zendframework/zend-tag/pull/3)
 - [ ] zendframework/zend-test
-- [ ] zendframework/zend-text [PR #2](https://github.com/zendframework/zend-text/pull/2)
+- [x] zendframework/zend-text [PR #2](https://github.com/zendframework/zend-text/pull/2)
 - [ ] zendframework/zend-validator, WIP by Enrico
 - [x] zendframework/zend-view, [PR #17](https://github.com/zendframework/zend-view/pull/17), [PR #15](https://github.com/zendframework/zend-view/pull/15)
