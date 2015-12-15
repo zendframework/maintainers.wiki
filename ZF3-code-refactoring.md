@@ -15,7 +15,7 @@ Here we report the list of ZF2 components to be refactored with the new [zend-se
 - [ ] zendframework/zend-form, WIP by Enrico
 - [x] zendframework/zend-i18n, [PR #12](https://github.com/zendframework/zend-i18n/pull/12)
 - [ ] zendframework/zend-inputfilter, WIP by [GianArb](https://github.com/GianArb)
-- [ ] zendframework/zend-log [PR #14](https://github.com/zendframework/zend-log/pull/14)
+- [x] zendframework/zend-log [PR #14](https://github.com/zendframework/zend-log/pull/14)
 - [ ] zendframework/zend-mail [PR #47](https://github.com/zendframework/zend-mail/pull/47) removed the usage of zend-servicemanager
 - [x] zendframework/zend-math [PR #5](https://github.com/zendframework/zend-math/pull/5) removed the usage of zend-servicemanager
 - [x] zendframework/zend-modulemanager [PR #13](https://github.com/zendframework/zend-modulemanager/pull/13), [PR #12](https://github.com/zendframework/zend-modulemanager/pull/12)
@@ -25,7 +25,7 @@ Here we report the list of ZF2 components to be refactored with the new [zend-se
 - [x] zendframework/zend-permissions-acl, [PR #7](https://github.com/zendframework/zend-permissions-acl/pull/7)
 - [x] zendframework/zend-serializer, [PR #2](https://github.com/zendframework/zend-serializer/pull/2)
 - [x] zendframework/zend-session, fixed the [PR #8](https://github.com/zendframework/zend-session/pull/8) of [@kynx](https://github.com/kynx)
-- [ ] zendframework/zend-tag [PR #3](https://github.com/zendframework/zend-tag/pull/3)
+- [x] zendframework/zend-tag [PR #3](https://github.com/zendframework/zend-tag/pull/3)
 - [ ] zendframework/zend-test
 - [ ] zendframework/zend-text [PR #2](https://github.com/zendframework/zend-text/pull/2)
 - [ ] zendframework/zend-validator, WIP by Enrico
