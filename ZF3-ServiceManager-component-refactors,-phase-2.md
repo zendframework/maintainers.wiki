@@ -76,7 +76,7 @@ For phase 2 of the service manager migration, we are updating existing component
 - [ ] zendframework/zend-file
 - [ ] zendframework/zend-filter
 - [ ] zendframework/zend-form
-- [ ] zendframework/zend-i18n
+- [ ] zendframework/zend-i18n, [PR #22](https://github.com/zendframework/zend-i18n/pull/22)
 - [ ] zendframework/zend-inputfilter
 - [ ] zendframework/zend-log, [PR #17](https://github.com/zendframework/zend-log/pull/17)
 - [ ] zendframework/zend-mail
