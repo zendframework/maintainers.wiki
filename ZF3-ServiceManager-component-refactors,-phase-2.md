@@ -1,8 +1,8 @@
-For phase 2 of the service manager migration, we are updating existing components to allow them to work with both v2 (specifically `^2.7.2`) and v3.  The following details typical steps/checks to perform, and then details the components to update.
+For phase 2 of the service manager migration, we are updating existing components to allow them to work with both v2 (specifically `^2.7.3`) and v3.  The following details typical steps/checks to perform, and then details the components to update.
 
 ## Steps/checks to perform
 
-- Update zend-servicemanager dependency to `^2.7.2 || ^3.0`
+- Update zend-servicemanager dependency to `^2.7.3 || ^3.0`
 - `AbstractPluginManager` implementations:
   - Set `$sharedByDefault` property of plugin managers to `$shareByDefault`, if defined.
   - Implement `validatePlugin()` as a proxy to `validate()`. Import `Zend\ServiceManager\Exception\InvalidServiceException`, and add the following:
