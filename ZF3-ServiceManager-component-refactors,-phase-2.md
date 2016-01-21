@@ -48,7 +48,7 @@ For phase 2 of the service manager migration, we are updating existing component
   - Create an `__invoke()` method compatible with v3, if it doesn't exist already; this method should encapsulate the logic for instance creation.
   - Modify or create the `createService()` method to proxy to `__invoke()`. It should pass the class name of the instance being created to that method as the `$requestedName`.
 - Update `AbstractFactoryInterface` implementations:
-  - Create a `canCreate()` method compatible with v3; this method should encapsulate the logic for instance creation.
+  - Create a `canCreate()` method compatible with v3; this method should encapsulate the logic for instance creation check.
   - Modify the `canCreateServiceWithName()` method:
     - implement the signature for v2
     - have it proxy to `canCreate()`.
