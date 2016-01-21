@@ -4,6 +4,13 @@ For phase 2 of the service manager migration, we are updating existing component
 
 - Update zend-servicemanager dependency to `^2.7.3 || ^3.0`
 - `AbstractPluginManager` implementations:
+  - Aliases should be created for plugins using each of the forms:
+    - lowercase
+    - camelCase
+    - TitleCase
+  - InvokableFactory entries for plugins need to be created using each of the forms:
+    - FQCN
+    - Normalized version of FQCN (lowercase, no separators)
   - Set `$sharedByDefault` property of plugin managers to `$shareByDefault`, if defined.
   - Implement `validatePlugin()` as a proxy to `validate()`. Import `Zend\ServiceManager\Exception\InvalidServiceException`, and add the following:
   
