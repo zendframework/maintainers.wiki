@@ -1,8 +1,8 @@
-For phase 2 of the service manager migration, we are updating existing components to allow them to work with both v2 (specifically `^2.7.3`) and v3.  The following details typical steps/checks to perform, and then details the components to update.
+For phase 2 of the service manager migration, we are updating existing components to allow them to work with both v2 (specifically `^2.7.5`) and v3.  The following details typical steps/checks to perform, and then details the components to update.
 
 ## Steps/checks to perform
 
-- Update zend-servicemanager dependency to `^2.7.3 || ^3.0`
+- Update zend-servicemanager dependency to `^2.7.4 || ^3.0.3`
 - `AbstractPluginManager` implementations:
   - Aliases should be created for plugins using each of the forms:
     - lowercase
