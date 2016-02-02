@@ -87,7 +87,6 @@ For phase 2 of the service manager migration, we are updating existing component
 - [ ] zendframework/zend-inputfilter [PR #86](https://github.com/zendframework/zend-inputfilter/pull/86)
 - [ ] zendframework/zend-log, [PR #17](https://github.com/zendframework/zend-log/pull/17)
 - [ ] zendframework/zend-mail
-- [ ] zendframework/zend-math
 - [ ] zendframework/zend-modulemanager (WIP by @ezimuel and @weierophinney)
 - [ ] zendframework/zend-mvc (WIP by @ezimuel and @weierophinney)
 - [ ] zendframework/zend-navigation
