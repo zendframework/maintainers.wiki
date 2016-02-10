@@ -131,7 +131,7 @@ For phase 2 of the service manager migration, we are updating existing component
 - [x] zendframework/zend-filter [PR #19](https://github.com/zendframework/zend-filter/pull/19)
 - [ ] zendframework/zend-form
 - [ ] zendframework/zend-hydrator [PR #17](https://github.com/zendframework/zend-hydrator/pull/17)
-- [ ] zendframework/zend-i18n, [PR #22](https://github.com/zendframework/zend-i18n/pull/22)
+- [x] zendframework/zend-i18n, [PR #22](https://github.com/zendframework/zend-i18n/pull/22)
 - [ ] zendframework/zend-inputfilter [PR #86](https://github.com/zendframework/zend-inputfilter/pull/86)
 - [x] zendframework/zend-log, [PR #17](https://github.com/zendframework/zend-log/pull/17)
 - [ ] zendframework/zend-mail
