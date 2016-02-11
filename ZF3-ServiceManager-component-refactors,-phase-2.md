@@ -126,7 +126,7 @@ For phase 2 of the service manager migration, we are updating existing component
 - [x] zendframework/zend-config, [PR #18](https://github.com/zendframework/zend-config/pull/18)
 - [ ] zendframework/zend-db
 - [ ] zendframework/zend-di
-- [ ] zendframework/zend-feed
+- [x] zendframework/zend-feed [PR #20](https://github.com/zendframework/zend-feed/pull/20)
 - [ ] zendframework/zend-file
 - [x] zendframework/zend-filter [PR #19](https://github.com/zendframework/zend-filter/pull/19)
 - [ ] zendframework/zend-form
