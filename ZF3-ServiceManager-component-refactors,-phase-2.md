@@ -121,7 +121,7 @@ For phase 2 of the service manager migration, we are updating existing component
 ## Components to update
 
 - [ ] zendframework/zend-barcode, [PR #16](https://github.com/zendframework/zend-barcode/pull/16)
-- [ ] zendframework/zend-cache, [PR #64](https://github.com/zendframework/zend-cache/pull/64)
+- [x] zendframework/zend-cache, [PR #64](https://github.com/zendframework/zend-cache/pull/64) / [PR #68](https://github.com/zendframework/zend-cache/pull/68) / [PR #69](https://github.com/zendframework/zend-cache/pull/69)
 - [x] zendframework/zend-code, [PR #36](https://github.com/zendframework/zend-code/pull/36)
 - [x] zendframework/zend-config, [PR #18](https://github.com/zendframework/zend-config/pull/18)
 - [ ] zendframework/zend-db
