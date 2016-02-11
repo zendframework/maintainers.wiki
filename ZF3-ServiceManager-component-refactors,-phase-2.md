@@ -2,7 +2,7 @@ For phase 2 of the service manager migration, we are updating existing component
 
 ## Steps/checks to perform
 
-- Update zend-servicemanager dependency to `^2.7.4 || ^3.0.3`
+- Update zend-servicemanager dependency to `^2.7.5 || ^3.0.3`
 - `AbstractPluginManager` implementations:
   - Aliases should be created for plugins using each of the forms:
     - lowercase
@@ -146,4 +146,4 @@ For phase 2 of the service manager migration, we are updating existing component
 - [ ] zendframework/zend-test
 - [x] zendframework/zend-text [PR #9](https://github.com/zendframework/zend-text/pull/9)
 - [ ] zendframework/zend-validator, [PR #51](https://github.com/zendframework/zend-validator/pull/51)
-- [ ] zendframework/zend-view
+- [ ] zendframework/zend-view [PR #35](https://github.com/zendframework/zend-view/pull/35)
