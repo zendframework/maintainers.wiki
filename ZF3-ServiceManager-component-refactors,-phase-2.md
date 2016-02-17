@@ -145,5 +145,5 @@ For phase 2 of the service manager migration, we are updating existing component
 - [x] zendframework/zend-tag, [PR #10](https://github.com/zendframework/zend-tag/pull/10)
 - [ ] zendframework/zend-test
 - [x] zendframework/zend-text [PR #9](https://github.com/zendframework/zend-text/pull/9)
-- [ ] zendframework/zend-validator, [PR #51](https://github.com/zendframework/zend-validator/pull/51)
+- [x] zendframework/zend-validator, [PR #51](https://github.com/zendframework/zend-validator/pull/51)
 - [ ] zendframework/zend-view [PR #35](https://github.com/zendframework/zend-view/pull/35)
