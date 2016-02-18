@@ -120,10 +120,10 @@ For phase 2 of the service manager migration, we are updating existing component
 
 ## Components to update
 
-- [x] zendframework/zend-barcode, [PR #16](https://github.com/zendframework/zend-barcode/pull/16)
-- [x] zendframework/zend-cache, [PR #64](https://github.com/zendframework/zend-cache/pull/64) / [PR #68](https://github.com/zendframework/zend-cache/pull/68) / [PR #69](https://github.com/zendframework/zend-cache/pull/69)
-- [x] zendframework/zend-code, [PR #36](https://github.com/zendframework/zend-code/pull/36)
-- [x] zendframework/zend-config, [PR #18](https://github.com/zendframework/zend-config/pull/18)
+- [x] zendframework/zend-barcode [PR #16](https://github.com/zendframework/zend-barcode/pull/16)
+- [x] zendframework/zend-cache [PR #64](https://github.com/zendframework/zend-cache/pull/64) / [PR #68](https://github.com/zendframework/zend-cache/pull/68) / [PR #69](https://github.com/zendframework/zend-cache/pull/69)
+- [x] zendframework/zend-code [PR #36](https://github.com/zendframework/zend-code/pull/36)
+- [x] zendframework/zend-config [PR #18](https://github.com/zendframework/zend-config/pull/18)
 - [ ] zendframework/zend-db
 - [ ] zendframework/zend-di
 - [x] zendframework/zend-feed [PR #20](https://github.com/zendframework/zend-feed/pull/20)
@@ -131,18 +131,18 @@ For phase 2 of the service manager migration, we are updating existing component
 - [x] zendframework/zend-filter [PR #19](https://github.com/zendframework/zend-filter/pull/19)
 - [ ] zendframework/zend-form [PR #40](https://github.com/zendframework/zend-form/pull/40)
 - [ ] zendframework/zend-hydrator [PR #17](https://github.com/zendframework/zend-hydrator/pull/17)
-- [x] zendframework/zend-i18n, [PR #22](https://github.com/zendframework/zend-i18n/pull/22)
+- [x] zendframework/zend-i18n [PR #22](https://github.com/zendframework/zend-i18n/pull/22)
 - [ ] zendframework/zend-inputfilter [PR #86](https://github.com/zendframework/zend-inputfilter/pull/86) / [PR 95](https://github.com/zendframework/zend-inputfilter/pull/95)
-- [x] zendframework/zend-log, [PR #17](https://github.com/zendframework/zend-log/pull/17)
-- [ ] zendframework/zend-mail
+- [x] zendframework/zend-log [PR #17](https://github.com/zendframework/zend-log/pull/17)
+- [x] zendframework/zend-mail [PR #47](https://github.com/zendframework/zend-mail/pull/47)
 - [ ] zendframework/zend-modulemanager (WIP by @ezimuel and @weierophinney)
 - [ ] zendframework/zend-mvc (WIP by @ezimuel and @weierophinney)
 - [ ] zendframework/zend-navigation
 - [ ] zendframework/zend-paginator
-- [x] zendframework/zend-permissions-acl, [PR #14](https://github.com/zendframework/zend-permissions-acl/pull/14)
-- [x] zendframework/zend-serializer, [PR #8](https://github.com/zendframework/zend-serializer/pull/8)
+- [x] zendframework/zend-permissions-acl [PR #14](https://github.com/zendframework/zend-permissions-acl/pull/14)
+- [x] zendframework/zend-serializer [PR #8](https://github.com/zendframework/zend-serializer/pull/8)
 - [ ] zendframework/zend-session
-- [x] zendframework/zend-tag, [PR #10](https://github.com/zendframework/zend-tag/pull/10)
+- [x] zendframework/zend-tag [PR #10](https://github.com/zendframework/zend-tag/pull/10)
 - [ ] zendframework/zend-test
 - [x] zendframework/zend-text [PR #9](https://github.com/zendframework/zend-text/pull/9)
 - [x] zendframework/zend-validator, [PR #51](https://github.com/zendframework/zend-validator/pull/51)
