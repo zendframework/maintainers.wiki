@@ -125,12 +125,12 @@ For phase 2 of the service manager migration, we are updating existing component
 - [ ] zendframework/zend-captcha
 - [x] zendframework/zend-code [PR #36](https://github.com/zendframework/zend-code/pull/36)
 - [x] zendframework/zend-config [PR #18](https://github.com/zendframework/zend-config/pull/18)
-- [ ] zendframework/zend-db [PR #85](https://github.com/zendframework/zend-db/pull/85)
+- [x] zendframework/zend-db [PR #85](https://github.com/zendframework/zend-db/pull/85)
 - [ ] zendframework/zend-di
 - [x] zendframework/zend-feed [PR #20](https://github.com/zendframework/zend-feed/pull/20)
 - [x] zendframework/zend-file [PR #18](https://github.com/zendframework/zend-file/pull/18)
 - [x] zendframework/zend-filter [PR #19](https://github.com/zendframework/zend-filter/pull/19)
-- [ ] zendframework/zend-form [PR #40](https://github.com/zendframework/zend-form/pull/40)
+- [x] zendframework/zend-form [PR #40](https://github.com/zendframework/zend-form/pull/40)
 - [x] zendframework/zend-hydrator [PR #17](https://github.com/zendframework/zend-hydrator/pull/17)
 - [x] zendframework/zend-i18n [PR #22](https://github.com/zendframework/zend-i18n/pull/22)
 - [x] zendframework/zend-inputfilter [PR #86](https://github.com/zendframework/zend-inputfilter/pull/86) / [PR 95](https://github.com/zendframework/zend-inputfilter/pull/95)
