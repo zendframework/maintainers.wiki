@@ -142,7 +142,7 @@ For phase 2 of the service manager migration, we are updating existing component
 - [ ] zendframework/zend-paginator
 - [x] zendframework/zend-permissions-acl [PR #14](https://github.com/zendframework/zend-permissions-acl/pull/14)
 - [x] zendframework/zend-serializer [PR #8](https://github.com/zendframework/zend-serializer/pull/8)
-- [ ] zendframework/zend-session
+- [ ] zendframework/zend-session (In progress by @weierophinney)
 - [x] zendframework/zend-tag [PR #10](https://github.com/zendframework/zend-tag/pull/10)
 - [ ] zendframework/zend-test
 - [x] zendframework/zend-text [PR #9](https://github.com/zendframework/zend-text/pull/9)
