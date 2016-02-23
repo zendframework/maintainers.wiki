@@ -126,7 +126,7 @@ For phase 2 of the service manager migration, we are updating existing component
 - [x] zendframework/zend-code [PR #36](https://github.com/zendframework/zend-code/pull/36)
 - [x] zendframework/zend-config [PR #18](https://github.com/zendframework/zend-config/pull/18)
 - [x] zendframework/zend-db [PR #85](https://github.com/zendframework/zend-db/pull/85)
-- [ ] zendframework/zend-di
+- [ ] zendframework/zend-di (WIP by @ezimuel)
 - [x] zendframework/zend-feed [PR #20](https://github.com/zendframework/zend-feed/pull/20)
 - [x] zendframework/zend-file [PR #18](https://github.com/zendframework/zend-file/pull/18)
 - [x] zendframework/zend-filter [PR #19](https://github.com/zendframework/zend-filter/pull/19)
@@ -139,7 +139,7 @@ For phase 2 of the service manager migration, we are updating existing component
 - [ ] zendframework/zend-modulemanager (WIP by @ezimuel and @weierophinney)
 - [ ] zendframework/zend-mvc (WIP by @ezimuel and @weierophinney)
 - [ ] zendframework/zend-navigation
-- [ ] zendframework/zend-paginator
+- [ ] zendframework/zend-paginator (WIP by @weierophinney)
 - [x] zendframework/zend-permissions-acl [PR #14](https://github.com/zendframework/zend-permissions-acl/pull/14)
 - [x] zendframework/zend-serializer [PR #8](https://github.com/zendframework/zend-serializer/pull/8)
 - [x] zendframework/zend-session [PR #29](https://github.com/zendframework/zend-session/pull/29)
