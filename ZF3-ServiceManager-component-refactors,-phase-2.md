@@ -122,7 +122,7 @@ For phase 2 of the service manager migration, we are updating existing component
 
 - [x] zendframework/zend-barcode [PR #16](https://github.com/zendframework/zend-barcode/pull/16)
 - [x] zendframework/zend-cache [PR #64](https://github.com/zendframework/zend-cache/pull/64) / [PR #68](https://github.com/zendframework/zend-cache/pull/68) / [PR #69](https://github.com/zendframework/zend-cache/pull/69)
-- [ ] zendframework/zend-captcha [PR #18](https://github.com/zendframework/zend-captcha/pull/18)
+- [x] zendframework/zend-captcha [PR #18](https://github.com/zendframework/zend-captcha/pull/18)
 - [x] zendframework/zend-code [PR #36](https://github.com/zendframework/zend-code/pull/36)
 - [x] zendframework/zend-config [PR #18](https://github.com/zendframework/zend-config/pull/18)
 - [x] zendframework/zend-db [PR #85](https://github.com/zendframework/zend-db/pull/85)
