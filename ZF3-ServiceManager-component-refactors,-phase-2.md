@@ -137,7 +137,7 @@ For phase 2 of the service manager migration, we are updating existing component
 - [x] zendframework/zend-log [PR #17](https://github.com/zendframework/zend-log/pull/17)
 - [x] zendframework/zend-mail [PR #47](https://github.com/zendframework/zend-mail/pull/47)
 - [x] zendframework/zend-modulemanager [PR #29](https://github.com/zendframework/zend-modulemanager/pull/29
-- [ ] zendframework/zend-mvc (WIP by @ezimuel and @weierophinney)
+- [ ] zendframework/zend-mvc [PR #76](https://github.com/zendframework/zend-mvc/pull/76) (WIP)
 - [x] zendframework/zend-navigation [PR #20](https://github.com/zendframework/zend-navigation/pull/20)
 - [x] zendframework/zend-paginator [PR #18](https://github.com/zendframework/zend-paginator/pull/18)
 - [x] zendframework/zend-permissions-acl [PR #14](https://github.com/zendframework/zend-permissions-acl/pull/14)
