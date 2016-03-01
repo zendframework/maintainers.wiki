@@ -144,7 +144,7 @@ For phase 2 of the service manager migration, we are updating existing component
 - [x] zendframework/zend-serializer [PR #8](https://github.com/zendframework/zend-serializer/pull/8)
 - [x] zendframework/zend-session [PR #29](https://github.com/zendframework/zend-session/pull/29)
 - [x] zendframework/zend-tag [PR #10](https://github.com/zendframework/zend-tag/pull/10)
-- [ ] zendframework/zend-test
+- [ ] zendframework/zend-test [PR #19](https://github.com/zendframework/zend-test/pull/19)
 - [x] zendframework/zend-text [PR #9](https://github.com/zendframework/zend-text/pull/9)
 - [x] zendframework/zend-validator, [PR #51](https://github.com/zendframework/zend-validator/pull/51)
 - [x] zendframework/zend-view [PR #35](https://github.com/zendframework/zend-view/pull/35)
