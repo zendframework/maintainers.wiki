@@ -31,20 +31,37 @@ The following is a list of required and optional components for zend-mvc.
 - zend-http (not required for console-only applications, but required for the default use cases as outlined by @akrabat above)
 - zend-modulemanager (used by the `Application` during bootstrapping)
 - zend-stdlib (`DispatchableInterface`, `RequestInterface`, `ResponseInterface`, `SplQueue`, `ArrayUtils`, etc.)
+- zend-filter (used by the console router, the `FilePostRedirectGet` controller plugin, and the `InjectTemplateListener`; this latter is required for the default workflow)
+- zend-json (used by `AbstractRestfulController`; could be removed if that class is refactored to remove automated JSON decoding)
 
 #### Semi-required components
 
 The following components are optional due to the fact that users may or may not opt into functionality that consumes them. As such, they could likely go in the `suggest` section of `composer.json`, and thus be required in development.
 
-- zend-psr7bridge (used by the MiddlewareListener, which is registered by default. However, if no routes map to middleware, no classes from this component are ever used)
 - zend-console (used for routing and in the view layer; if you're not defining any console routes, and not using any 3rd party tools that do, it's irrelevant. However invocation of `public/index.php` from the CLI will fail if it's not present)
-- zend-authentication (used by the `Identity` controller plugin; only required if using that plugin)
+- zend-psr7bridge (used by the MiddlewareListener, which is registered by default. However, if no routes map to middleware, no classes from this component are ever used)
+- zend-text (used by the console `RouteNotFoundStrategy` for displaying errors; if console is not present, this becomes optional)
+- zend-validator (used by the console router; optional based on usage of zend-console)
 
 #### Tasks
 
 - [ ] Reduce dependency list to those listed above.
 - [ ] Remove factories and artifacts not related to the components listed above.
     - Predicated by the tasks in the next section.
+    
+### Controller plugins
+
+Controller plugins are one area where integration is the norm, making de-coupling difficult. 
+The proposed option is to move each into its own repository, and suggest each via zend-mvc.
+
+In particular, the following plugins have external dependencies outside those of the zend-mvc core:
+
+- [ ] `PostRedirectGet` (zend-session)
+- [ ] `FilePostRedirectGet` (zend-filter, zend-form, zend-inputfilter, zend-session, zend-validator)
+- [ ] `FlashMessenger` (zend-session)
+- [ ] `Identity` (zend-authentication)
+- [ ] `CreateConsoleNotFoundModel` (zend-console)
+
 
 ### Dependencies to remove
 
@@ -62,27 +79,44 @@ Everything else can and should be removed. Removal includes:
 
 These include:
 
+- [ ] zend-authentication (should bring in factories from zf-mvc-auth)
 - [ ] zend-di
-- [ ] zend-filter
+- [ ] zend-filter (remains a zend-mvc requirement; plugin factory should move to component)
 - [ ] zend-form
 - [ ] zend-hydrator
-- [ ] zend-i18n
 - [ ] zend-inputfilter
-- [ ] zend-json
 - [ ] zend-log
 - [ ] zend-router [PR #1](https://github.com/zendframework/zend-router/pull/1)
-- [ ] zend-session
+- [ ] zend-session (factories are already in component; just needs config provider/module)
 - [ ] zend-serializer
-- [ ] zend-text
-- [ ] zend-uri (this is a dependency of zend-http anyways)
-- [ ] zend-validator
-- [ ] zend-version (this component is legacy at best at this time)
+- [ ] zend-uri (just remove from list; this is a dependency of zend-http anyways)
+- [ ] zend-validator (remains a zend-mvc dev requirement; plugin factory should move to component)
+- [ ] zend-version (used to present console default console usage message; refactor to remove that)
+
+Some components are listed in the dev section because one or more of the above make use of them; in most cases, they should get the same treatment:
+
+- [ ] zend-cache is used specifically when testing the zend-i18n integration. It also defines factories in the component, so should be updated to add a config provider and `Module` class. If zend-mvc-specific zend-i18n is moved to another component, the requirement can be removed entirely from zend-mvc.
+
+Some components require special treatment:
+
+- [ ] zend-i18n
+    - [ ] create a separate package for the MVC integration (zend-mvc-i18n)
+        - [ ] provides the `DummyTranslator`
+        - [ ] provides the "integration" translator (the one implementing multiple translation interfaces)
+        - [ ] provides the translation service factory mapped to `MvcTranslator`
+    - [ ] update the zend-i18n package
+        - [ ] define the translator loader plugin manager factory
+- [ ] zend-router
+    - [ ] add optional dependency on zend-mvc-i18n
+- [ ] zend-json
+    - [ ] split server into separate component
+    - [ ] consider refactoring `AbstractRestfulController` to remove automated deserialization
+
 
 Interestingly, there are other components *not* currently in the `composer.json` that likely could stand the module treatment, too, due to their common appearance in applications:
 
-- [ ] zend-cache
-- [ ] zend-db
-- [ ] zend-ldap
-- [ ] zend-mail
-- [ ] zend-navigation
-- [ ] zend-paginator
+- [ ] zend-db (already defines factories; add config provider and `Module` class)
+- [ ] zend-ldap (currently has no factories, but should)
+- [ ] zend-mail (defines an SMTP protocol plugin manager)
+- [ ] zend-navigation (defines factories; needs config provider and `Module` class)
+- [ ] zend-paginator (defines `AdapterPluginManager` and specific adapter factories, as well as `ScrollingStyle` plugin manager; needs config provider and `Module` class)
