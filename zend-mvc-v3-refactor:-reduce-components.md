@@ -62,7 +62,6 @@ Everything else can and should be removed. Removal includes:
 
 These include:
 
-- [ ] zend-cache
 - [ ] zend-di
 - [ ] zend-filter
 - [ ] zend-form
@@ -81,8 +80,9 @@ These include:
 
 Interestingly, there are other components *not* currently in the `composer.json` that likely could stand the module treatment, too, due to their common appearance in applications:
 
-- [ ] zend-navigation
-- [ ] zend-paginator
+- [ ] zend-cache
 - [ ] zend-db
 - [ ] zend-ldap
 - [ ] zend-mail
+- [ ] zend-navigation
+- [ ] zend-paginator
