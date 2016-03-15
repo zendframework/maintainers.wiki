@@ -38,6 +38,7 @@ The following components are optional due to the fact that users may or may not 
 
 - zend-psr7bridge (used by the MiddlewareListener, which is registered by default. However, if no routes map to middleware, no classes from this component are ever used)
 - zend-console (used for routing and in the view layer; if you're not defining any console routes, and not using any 3rd party tools that do, it's irrelevant. However invocation of `public/index.php` from the CLI will fail if it's not present)
+- zend-authentication (used by the `Identity` controller plugin; only required if using that plugin)
 
 #### Tasks
 
@@ -61,7 +62,6 @@ Everything else can and should be removed. Removal includes:
 
 These include:
 
-- [ ] zend-authentication
 - [ ] zend-cache
 - [ ] zend-di
 - [ ] zend-filter
