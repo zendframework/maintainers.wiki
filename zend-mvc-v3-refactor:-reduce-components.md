@@ -43,21 +43,21 @@ Some of us consider mixing the MVC with console usage an anti-pattern, and we ha
 > 
 > @weierophinney is currently working on the tasks in this section.
 
-- [ ] Separate console functionality into a separate package, zend-mvc-console
-    - [ ] move all console-specific factories to this package
-    - [ ] move the console routes present in zend-router into this package
-        - [ ] add a delegator factory for the `RouterInterface` service that returns the `ConsoleRouter` service if a console environment is detected
-        - [ ] remove the requirements on zend-filter and zend-validator
-    - [ ] move the `AbstractConsoleController` into this package
-    - [ ] move the console view manager and related classes to this package
-        - [ ] add a delegator factory for the `ViewManager` service that returns the `ConsoleViewManager` service if a console environment is detected
-    - [ ] add a specialized `InjectRoutematchParamsListener` that injects `ConsoleRequest` params, and registers at the same priority as the one in zend-mvc
-    - [ ] add a delegator factory for the `Request` and `Response` services that return console-specific instances if a console environment is detected
-    - [ ] move the `ConsoleResponseSender` to this package
-        - [ ] add a delegator factory for the `Zend\Mvc\SendResponseListener` to attach the `ConsoleResponseSender at the appropriate priority
-- [ ] Update zend-router
-  - [ ] remove console-based routing and configuration
-  - [ ] update `RouterFactory` to remove console awareness; have it simply proxy to the `HttpRouter` service
+- [x] Separate console functionality into a separate package, zend-mvc-console
+    - [x] move all console-specific factories to this package
+    - [x] move the console routes present in zend-router into this package
+        - [x] add a delegator factory for the `RouterInterface` service that returns the `ConsoleRouter` service if a console environment is detected
+        - [x] remove the requirements on zend-filter and zend-validator
+    - [x] move the `AbstractConsoleController` into this package
+    - [x] move the console view manager and related classes to this package
+        - [x] add a delegator factory for the `ViewManager` service that returns the `ConsoleViewManager` service if a console environment is detected
+    - [x] add a specialized `InjectRoutematchParamsListener` that injects `ConsoleRequest` params, and registers at the same priority as the one in zend-mvc
+    - [x] add a delegator factory for the `Request` and `Response` services that return console-specific instances if a console environment is detected
+    - [x] move the `ConsoleResponseSender` to this package
+        - [x] add a delegator factory for the `Zend\Mvc\SendResponseListener` to attach the `ConsoleResponseSender at the appropriate priority
+- [x] Update zend-router
+  - [x] remove console-based routing and configuration
+  - [x] update `RouterFactory` to remove console awareness; have it simply proxy to the `HttpRouter` service
 - [ ] update zend-mvc
     - [ ] update `ViewManagerFactory` to only proxy to the `HttpViewManager`
     - [ ] update the `InjectRoutematchParamsListener` to remove `ConsoleRequest` awareness
