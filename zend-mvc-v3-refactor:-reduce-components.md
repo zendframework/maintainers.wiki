@@ -59,11 +59,12 @@ Some of us consider mixing the MVC with console usage an anti-pattern, and we ha
   - [x] remove console-based routing and configuration
   - [x] update `RouterFactory` to remove console awareness; have it simply proxy to the `HttpRouter` service
 - [ ] update zend-mvc
-    - [ ] update `ViewManagerFactory` to only proxy to the `HttpViewManager`
-    - [ ] update the `InjectRoutematchParamsListener` to remove `ConsoleRequest` awareness
-    - [ ] update the `RequestFactory` and `ResponseFactory` to remove `ConsoleRequest` awareness
-    - [ ] update the `SendResponseListener` to remove registration of the `ConsoleResponseSender`
-    - [ ] add a suggestion for zend-mvc-console
+    - [x] update `ViewManagerFactory` to only proxy to the `HttpViewManager`
+    - [x] update the `InjectRoutematchParamsListener` to remove `ConsoleRequest` awareness
+    - [x] update the `RequestFactory` and `ResponseFactory` to remove `ConsoleRequest` awareness
+    - [x] update the `SendResponseListener` to remove registration of the `ConsoleResponseSender`
+    - [x] add a suggestion for zend-mvc-console
+    - [ ] merge [#99](https://github.com/zendframework/zend-mvc/pull/99)
     
 ## Split out (some) controller plugins
 
