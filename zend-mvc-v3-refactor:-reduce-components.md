@@ -72,7 +72,7 @@ In particular, the following plugins have external dependencies outside those of
 - [ ] `FilePostRedirectGet` (zend-filter, zend-form, zend-inputfilter, zend-session, zend-validator)
 - [ ] `FlashMessenger` (zend-session)
 - [ ] `Identity` (zend-authentication)
-- [ ] `CreateConsoleNotFoundModel` (zend-console)
+- [x] `CreateConsoleNotFoundModel` (moved to zend-mvc-console)
 
 ## Split out MVC-specific i18n functionality
 
