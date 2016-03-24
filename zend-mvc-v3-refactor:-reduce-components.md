@@ -116,7 +116,7 @@ Alternately, we can keep it; however, it would be useful if it could split out t
 
 As such, tasks are:
 
-- [ ] split zend-json server subcomponent into separate component
+- [ ] split zend-json server subcomponent into separate component `(WIP by @webit4me)`
 - [ ] consider refactoring `AbstractRestfulController` to remove automated deserialization
 
 ## Proposed Dependencies
