@@ -39,10 +39,6 @@ In examination, zend-filter and zend-validator are no longer actually used in th
 
 Some of us consider mixing the MVC with console usage an anti-pattern, and we have recommended usage of [zf-console](https://github.com/zendframework/zf-console) as an alternative. However, we also do not want to break existing applications unnecessarily on upgrading to version 3. As such, the recommendation is:
 
-> ### WIP!
-> 
-> @weierophinney is currently working on the tasks in this section.
-
 - [x] Separate console functionality into a separate package, zend-mvc-console
     - [x] move all console-specific factories to this package
     - [x] move the console routes present in zend-router into this package
@@ -58,13 +54,13 @@ Some of us consider mixing the MVC with console usage an anti-pattern, and we ha
 - [x] Update zend-router
   - [x] remove console-based routing and configuration
   - [x] update `RouterFactory` to remove console awareness; have it simply proxy to the `HttpRouter` service
-- [ ] update zend-mvc
+- [x] update zend-mvc
     - [x] update `ViewManagerFactory` to only proxy to the `HttpViewManager`
     - [x] update the `InjectRoutematchParamsListener` to remove `ConsoleRequest` awareness
     - [x] update the `RequestFactory` and `ResponseFactory` to remove `ConsoleRequest` awareness
     - [x] update the `SendResponseListener` to remove registration of the `ConsoleResponseSender`
     - [x] add a suggestion for zend-mvc-console
-    - [ ] merge [#99](https://github.com/zendframework/zend-mvc/pull/99)
+    - [x] merge [#99](https://github.com/zendframework/zend-mvc/pull/99)
     
 ## Split out (some) controller plugins
 
