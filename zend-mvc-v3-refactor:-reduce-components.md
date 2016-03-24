@@ -68,7 +68,7 @@ Controller plugins are one area where integration is the norm, making de-couplin
 
 In particular, the following plugins have external dependencies outside those of the zend-mvc core:
 
-- [ ] `PostRedirectGet` (zend-session)
+- [ ] `PostRedirectGet` (zend-session) (WIP by [@weierophinney](https://github.com/weierophinney))
 - [ ] `FilePostRedirectGet` (zend-filter, zend-form, zend-inputfilter, zend-session, zend-validator)
 - [ ] `FlashMessenger` (zend-session)
 - [ ] `Identity` (zend-authentication)
@@ -78,8 +78,8 @@ Suggested approach:
 
 - Create a repository in the name format `zend-mvc-plugin-<lowercase plugin name>`.
 - Create a `composer.json` that lists zend-mvc as a dependency, as well as any other components required by the plugin, and lists itself as a zend-component-installer component.
-- Copy src and tests for the plugin to that repository. Namespaces should be preserved.
-- Add a delegator factory for the zend-mvc `ControllerPluginManager` service that adds entries for the plugin.
+- Copy src and tests for the plugin to that repository. You *will* need to create a new namespace for the plugin, typically along the lines of `Zend\Mvc\Plugin\<TitleCasePluginName>`; this is necessary to ensure that you can expose the component as a module.
+- Add a delegator factory for the zend-mvc `ControllerPluginManager` service that adds entries for the plugin, *including aliases from the previous plugin name to the new class name*.
 - Add a `Module` class that returns configuration for mapping the delegator factory.
 - Once complete, remove component from develop branch of zend-mvc (via a pull request). Pull request must include:
   - removal of source and tests for the component
