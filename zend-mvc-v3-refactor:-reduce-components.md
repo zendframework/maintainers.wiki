@@ -74,6 +74,18 @@ In particular, the following plugins have external dependencies outside those of
 - [ ] `Identity` (zend-authentication)
 - [x] `CreateConsoleNotFoundModel` (moved to zend-mvc-console)
 
+Suggested approach:
+
+- Create a repository in the name format `zend-mvc-plugin-<lowercase plugin name>`.
+- Create a `composer.json` that lists zend-mvc as a dependency, as well as any other components required by the plugin, and lists itself as a zend-component-installer component.
+- Copy src and tests for the plugin to that repository. Namespaces should be preserved.
+- Add a delegator factory for the zend-mvc `ControllerPluginManager` service that adds entries for the plugin.
+- Add a `Module` class that returns configuration for mapping the delegator factory.
+- Once complete, remove component from develop branch of zend-mvc (via a pull request). Pull request must include:
+  - removal of source and tests for the component
+  - removal of the plugin's entry in the controller `PluginManager`.
+  - documentation in the migration guide indicating the removal, and which package to install to provide the functionality.
+
 ## Split out MVC-specific i18n functionality
 
 zend-mvc defines a number of things that are related to zend-i18n:
