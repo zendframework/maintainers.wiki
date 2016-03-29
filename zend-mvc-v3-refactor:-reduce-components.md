@@ -70,7 +70,7 @@ In particular, the following plugins have external dependencies outside those of
 
 - [x] `PostRedirectGet` (zend-session) [zend-mvc-plugin-prg](https://github.com/zendframework/zend-mvc-plugin-prg)
 - [x] `FilePostRedirectGet` (zend-filter, zend-form, zend-inputfilter, zend-session, zend-validator) [zend-mvc-plugin-fileprg](https://github.com/zendframework/zend-mvc-plugin-fileprg)
-- [ ] `FlashMessenger` (zend-session)
+- [x] `FlashMessenger` (zend-session) [zend-mvc-plugin-flashmessenger](https://github.com/zendframework/zend-mvc-plugin-flashmessenger)
 - [ ] `Identity` (zend-authentication)
 - [x] `CreateConsoleNotFoundModel` (moved to zend-mvc-console)
 
