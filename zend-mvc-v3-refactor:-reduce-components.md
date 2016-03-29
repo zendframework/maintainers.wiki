@@ -69,7 +69,7 @@ Controller plugins are one area where integration is the norm, making de-couplin
 In particular, the following plugins have external dependencies outside those of the zend-mvc core:
 
 - [x] `PostRedirectGet` (zend-session) [zend-mvc-plugin-prg](https://github.com/zendframework/zend-mvc-plugin-prg)
-- [ ] `FilePostRedirectGet` (zend-filter, zend-form, zend-inputfilter, zend-session, zend-validator)
+- [x] `FilePostRedirectGet` (zend-filter, zend-form, zend-inputfilter, zend-session, zend-validator) [zend-mvc-plugin-fileprg](https://github.com/zendframework/zend-mvc-plugin-fileprg)
 - [ ] `FlashMessenger` (zend-session)
 - [ ] `Identity` (zend-authentication)
 - [x] `CreateConsoleNotFoundModel` (moved to zend-mvc-console)
