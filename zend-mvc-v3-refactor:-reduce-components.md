@@ -101,6 +101,7 @@ The proposal is to split this into its own zend-mvc-i18n package, with the follo
     - [ ] provides the `DummyTranslator`
     - [ ] provides the "integration" translator (the one implementing multiple translation interfaces)
     - [ ] provides the translation service factory mapped to `MvcTranslator`
+    - [ ] register the i18n view helper configuration (likely through a delegator factory on zend-view)
     - [ ] add a config provider and a module class
 - [ ] update the zend-i18n package
     - [ ] define the translator loader plugin manager factory
