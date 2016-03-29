@@ -73,7 +73,7 @@ In particular, the following plugins have external dependencies outside those of
 - [x] `FlashMessenger` (zend-session) [zend-mvc-plugin-flashmessenger](https://github.com/zendframework/zend-mvc-plugin-flashmessenger)
 - [x] `Identity` (zend-authentication) [zend-mvc-plugin-identity](https://github.com/zendframework/zend-mvc-plugin-identity)
 - [x] `CreateConsoleNotFoundModel` (moved to zend-mvc-console)
-- [ ] Update zend-mvc to remove the above ([PR #108](https://github.com/zendframework/zend-mvc/pull/108))
+- [x] Update zend-mvc to remove the above ([PR #108](https://github.com/zendframework/zend-mvc/pull/108))
 
 Suggested approach:
 
