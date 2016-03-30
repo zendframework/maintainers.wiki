@@ -97,17 +97,18 @@ zend-mvc defines a number of things that are related to zend-i18n:
 
 The proposal is to split this into its own zend-mvc-i18n package, with the following tasks:
 
-- [ ] create a separate package for the MVC integration (zend-mvc-i18n) (WIP by [@weierophinney](https://github.com/weierophinney))
-    - [x] provides the `DummyTranslator`
+- [x] create a separate package for the MVC integration ([zend-mvc-i18n](https://zendframework.github.io/zend-mvc-i18n/)    - [x] provides the `DummyTranslator`
     - [x] provides the "integration" translator (the one implementing multiple translation interfaces)
     - [x] provides the translation service factory mapped to `MvcTranslator`
-    - [ ] add a config provider and a module class
+    - [x] add a config provider and a module class
 - [x] update the zend-i18n package ([PR #40](https://github.com/zendframework/zend-i18n/pull/40))
     - [x] define the translator loader plugin manager factory
     - [x] add a config provider and a module class
       - [x] register the i18n view helper configuration
-- [ ] zend-router
-    - [ ] add optional dependency on zend-mvc-i18n
+- [x] zend-router
+    - [x] add optional dependency on zend-mvc-i18n
+- [ ] remove i18n functionality from zend-mvc (WIP by [@weierophinney](https://github.com/weierophinney))
+
 
 ## zend-json
 
