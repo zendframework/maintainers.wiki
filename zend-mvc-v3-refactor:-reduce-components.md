@@ -107,7 +107,7 @@ The proposal is to split this into its own zend-mvc-i18n package, with the follo
       - [x] register the i18n view helper configuration
 - [x] zend-router
     - [x] add optional dependency on zend-mvc-i18n
-- [ ] remove i18n functionality from zend-mvc (WIP by [@weierophinney](https://github.com/weierophinney))
+- [x] remove i18n functionality from zend-mvc ([PR #110](https://github.com/zendframework/zend-mvc/pull/110))
 
 
 ## zend-json
