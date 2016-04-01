@@ -118,7 +118,8 @@ Alternately, we can keep it; however, it would be useful if it could split out t
 
 As such, tasks are:
 
-- [ ] split zend-json server subcomponent into separate component `(WIP by @webit4me)`
+- [x] split zend-json server subcomponent into separate component ([zend-json-server](https://zendframework.github.io/zend-json-server/), accomplished by @webit4me)
+- [x] split `Zend\Json\Json::fromXml()` into separate component ([zend-xml2json](https://zendframework.github.io/zend-xml2json/))
 - [ ] consider refactoring `AbstractRestfulController` to remove automated deserialization
 
 ## Proposed Dependencies
