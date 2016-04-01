@@ -167,26 +167,23 @@ Everything else can and should be removed. Removal includes:
 
 These include:
 
-- [ ] zend-authentication (should bring in factories from zf-mvc-auth)
+- [x] zend-authentication (could also consider bringing in factories from zf-mvc-auth)
 - [ ] zend-di
 - [ ] zend-filter (remains a zend-mvc requirement; plugin factory should move to component)
 - [ ] zend-form
 - [ ] zend-hydrator
 - [ ] zend-inputfilter
 - [ ] zend-log
-- [ ] zend-router ([PR #1](https://github.com/zendframework/zend-router/pull/1) slightly addresses this, but is incomplete until zend-i18n and zend-console changes occur)
+- [x] zend-router
 - [ ] zend-session (factories are already in component; just needs config provider/module)
 - [ ] zend-serializer
-- [ ] zend-uri (just remove from list; this is a dependency of zend-http anyways)
+- [x] zend-uri (just remove from list; this is a dependency of zend-http anyways)
 - [ ] zend-validator (remains a zend-mvc dev requirement; plugin factory should move to component)
-- [ ] zend-version (used to present console default console usage message; refactor to remove that)
-
-Some components are listed in the dev section because one or more of the above make use of them; in most cases, they should get the same treatment:
-
-- [ ] zend-cache is used specifically when testing the zend-i18n integration. It also defines factories in the component, so should be updated to add a config provider and `Module` class. If zend-mvc-specific zend-i18n is moved to another component, the requirement can be removed entirely from zend-mvc.
+- [x] zend-version (used to present console default console usage message; refactor to remove that)
 
 Interestingly, there are other components *not* currently in the `composer.json` that likely could stand the module treatment, too, due to their common appearance in applications:
 
+- [ ] zend-cache (already defines factories; add a config provider and `Module` class)
 - [ ] zend-db (already defines factories; add config provider and `Module` class)
 - [ ] zend-ldap (currently has no factories, but should)
 - [ ] zend-mail (defines an SMTP protocol plugin manager)
