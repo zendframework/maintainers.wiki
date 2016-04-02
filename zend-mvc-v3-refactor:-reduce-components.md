@@ -120,7 +120,7 @@ As such, tasks are:
 
 - [x] split zend-json server subcomponent into separate component ([zend-json-server](https://zendframework.github.io/zend-json-server/), accomplished by @webit4me)
 - [x] split `Zend\Json\Json::fromXml()` into separate component ([zend-xml2json](https://zendframework.github.io/zend-xml2json/))
-- [ ] consider refactoring `AbstractRestfulController` to remove automated deserialization
+- [x] consider refactoring `AbstractRestfulController` to remove automated deserialization (modified to use `json_decode()` by default, fallback to `Zend\Json\Json::decode()` if present, and raise an exception if neither is available)
 
 ## Proposed Dependencies
 
