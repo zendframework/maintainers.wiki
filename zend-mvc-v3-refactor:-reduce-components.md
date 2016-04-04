@@ -136,7 +136,7 @@ The following is a list of required and optional components for zend-mvc.
 - zend-http (not required for console-only applications, but required for the default use cases as outlined by @akrabat above)
 - zend-modulemanager (used by the `Application` during bootstrapping)
 - zend-stdlib (`DispatchableInterface`, `RequestInterface`, `ResponseInterface`, `SplQueue`, `ArrayUtils`, etc.)
-- zend-filter (used by the `FilePostRedirectGet` controller plugin, and the `InjectTemplateListener`; this latter is required for the default workflow)
+- zend-filter (used by the `FilePostRedirectGet` controller plugin, and the `InjectTemplateListener`; this latter is required for the default workflow. Inlining the logic would allow removal of zend-filter)
 - zend-json (used by `AbstractRestfulController`; could be removed if that class is refactored to remove automated JSON decoding)
 
 #### Semi-required components
@@ -147,7 +147,7 @@ The following components are optional due to the fact that users may or may not 
 
 #### Tasks
 
-- [ ] Reduce dependency list to those listed above.
+- [ ] Reduce dependency list to those listed above. ([PR #115](https://github.com/zendframework/zend-mvc/pull/115))
 - [ ] Remove factories and artifacts not related to the components listed above.
     - Predicated by the tasks in both the previous and next sections.
 
