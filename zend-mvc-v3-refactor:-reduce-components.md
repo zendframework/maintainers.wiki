@@ -172,7 +172,7 @@ These include:
 - [ ] zend-filter (remains a zend-mvc requirement; plugin factory should move to component)
 - [ ] zend-form
 - [ ] zend-hydrator
-- [ ] zend-inputfilter
+- [ ] zend-inputfilter (WIP by [@webit4me](https://github.com/webit4me))
 - [ ] zend-log
 - [x] zend-router
 - [ ] zend-session (factories are already in component; just needs config provider/module)
