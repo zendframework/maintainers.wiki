@@ -168,7 +168,7 @@ Everything else can and should be removed. Removal includes:
 These include:
 
 - [x] zend-authentication (could also consider bringing in factories from zf-mvc-auth)
-- [ ] zend-di (WIP by [@weierophinney](https://github.com/weierophinney))
+- [ ] zend-di (see [zend-servicemanager-di](https://github.com/zendframework/zend-servicemanager-di) and [PR #116](https://github.com/zendframework/zend-mvc/pull/116))
 - [ ] zend-filter (remains a zend-mvc requirement; plugin factory should move to component)
 - [ ] zend-form
 - [ ] zend-hydrator
