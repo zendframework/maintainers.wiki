@@ -171,7 +171,7 @@ These include:
 - [x] zend-di (see [zend-servicemanager-di](https://github.com/zendframework/zend-servicemanager-di) and [PR #116](https://github.com/zendframework/zend-mvc/pull/116))
 - [x] zend-filter ([zend-filter PR #25](https://github.com/zendframework/zend-filter/pull/25) and [zend-mvc PR #117](https://github.com/zendframework/zend-mvc/pull/117))
 - [ ] zend-form
-- [ ] zend-hydrator (WIP by [@weierophinney](https://github.com/weierophinney))
+- [x] zend-hydrator ([zend-hydrator PR #26](https://github.com/zendframework/zend-hydrator/pull/26) and [zend-mvc PR #120](https://github.com/zendframework/zend-mvc/pull/120))
 - [ ] zend-inputfilter (WIP by [@webit4me](https://github.com/webit4me))
 - [ ] zend-log
 - [x] zend-router
