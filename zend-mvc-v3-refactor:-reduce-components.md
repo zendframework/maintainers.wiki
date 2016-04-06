@@ -171,12 +171,12 @@ These include:
 - [x] zend-di (see [zend-servicemanager-di](https://github.com/zendframework/zend-servicemanager-di) and [PR #116](https://github.com/zendframework/zend-mvc/pull/116))
 - [x] zend-filter ([zend-filter PR #25](https://github.com/zendframework/zend-filter/pull/25) and [zend-mvc PR #117](https://github.com/zendframework/zend-mvc/pull/117))
 - [ ] zend-form
-- [ ] zend-hydrator
+- [ ] zend-hydrator (WIP by [@weierophinney](https://github.com/weierophinney))
 - [ ] zend-inputfilter (WIP by [@webit4me](https://github.com/webit4me))
 - [ ] zend-log
 - [x] zend-router
 - [ ] zend-session (factories are already in component; just needs config provider/module)
-- [ ] zend-serializer ([zend-serializer PR #14](https://github.com/zendframework/zend-serializer/pull/14); zend-mvc WIP by @weierophinney)
+- [x] zend-serializer ([zend-serializer PR #14](https://github.com/zendframework/zend-serializer/pull/14) and [zend-mvc PR #119](https://github.com/zendframework/zend-mvc/pull/119))
 - [x] zend-uri (just remove from list; this is a dependency of zend-http anyways)
 - [x] zend-validator ([zend-validator PR #63](https://github.com/zendframework/zend-validator/pull/63) and [zend-mvc PR #118](https://github.com/zendframework/zend-mvc/pull/118))
 - [x] zend-version (used to present console default console usage message; refactor to remove that)
