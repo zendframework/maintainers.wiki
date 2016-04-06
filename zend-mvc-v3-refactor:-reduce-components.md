@@ -176,9 +176,9 @@ These include:
 - [ ] zend-log
 - [x] zend-router
 - [ ] zend-session (factories are already in component; just needs config provider/module)
-- [ ] zend-serializer
+- [ ] zend-serializer (WIP by [@weierophinney](https://github.com/weierophinney))
 - [x] zend-uri (just remove from list; this is a dependency of zend-http anyways)
-- [ ] zend-validator (WIP by [@weierophinney](https://zendframework/weierophinney))
+- [x] zend-validator ([zend-validator PR #63](https://github.com/zendframework/zend-validator/pull/63) and [zend-mvc PR #118](https://github.com/zendframework/zend-mvc/pull/118))
 - [x] zend-version (used to present console default console usage message; refactor to remove that)
 
 Interestingly, there are other components *not* currently in the `composer.json` that likely could stand the module treatment, too, due to their common appearance in applications:
