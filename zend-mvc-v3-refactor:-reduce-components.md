@@ -169,7 +169,7 @@ These include:
 
 - [x] zend-authentication (could also consider bringing in factories from zf-mvc-auth)
 - [x] zend-di (see [zend-servicemanager-di](https://github.com/zendframework/zend-servicemanager-di) and [PR #116](https://github.com/zendframework/zend-mvc/pull/116))
-- [ ] zend-filter (WIP by [@weierophinney](https://github.com/weierophinney))
+- [ ] zend-filter ([zend-filter PR #25](https://github.com/zendframework/zend-filter/pull/25) and [zend-mvc PR #117](https://github.com/zendframework/zend-mvc/pull/117))
 - [ ] zend-form
 - [ ] zend-hydrator
 - [ ] zend-inputfilter (WIP by [@webit4me](https://github.com/webit4me))
