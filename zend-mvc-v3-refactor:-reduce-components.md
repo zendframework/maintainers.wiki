@@ -176,7 +176,7 @@ These include:
 - [ ] zend-log
 - [x] zend-router
 - [ ] zend-session (factories are already in component; just needs config provider/module)
-- [ ] zend-serializer (WIP by [@weierophinney](https://github.com/weierophinney))
+- [ ] zend-serializer ([zend-serializer PR #14](https://github.com/zendframework/zend-serializer/pull/14); zend-mvc WIP by @weierophinney)
 - [x] zend-uri (just remove from list; this is a dependency of zend-http anyways)
 - [x] zend-validator ([zend-validator PR #63](https://github.com/zendframework/zend-validator/pull/63) and [zend-mvc PR #118](https://github.com/zendframework/zend-mvc/pull/118))
 - [x] zend-version (used to present console default console usage message; refactor to remove that)
