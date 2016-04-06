@@ -169,7 +169,7 @@ These include:
 
 - [x] zend-authentication (could also consider bringing in factories from zf-mvc-auth)
 - [x] zend-di (see [zend-servicemanager-di](https://github.com/zendframework/zend-servicemanager-di) and [PR #116](https://github.com/zendframework/zend-mvc/pull/116))
-- [ ] zend-filter ([zend-filter PR #25](https://github.com/zendframework/zend-filter/pull/25) and [zend-mvc PR #117](https://github.com/zendframework/zend-mvc/pull/117))
+- [x] zend-filter ([zend-filter PR #25](https://github.com/zendframework/zend-filter/pull/25) and [zend-mvc PR #117](https://github.com/zendframework/zend-mvc/pull/117))
 - [ ] zend-form
 - [ ] zend-hydrator
 - [ ] zend-inputfilter (WIP by [@webit4me](https://github.com/webit4me))
@@ -178,7 +178,7 @@ These include:
 - [ ] zend-session (factories are already in component; just needs config provider/module)
 - [ ] zend-serializer
 - [x] zend-uri (just remove from list; this is a dependency of zend-http anyways)
-- [ ] zend-validator (remains a zend-mvc dev requirement; plugin factory should move to component)
+- [ ] zend-validator (WIP by [@weierophinney](https://zendframework/weierophinney))
 - [x] zend-version (used to present console default console usage message; refactor to remove that)
 
 Interestingly, there are other components *not* currently in the `composer.json` that likely could stand the module treatment, too, due to their common appearance in applications:
