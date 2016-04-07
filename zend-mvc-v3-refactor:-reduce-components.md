@@ -172,7 +172,7 @@ These include:
 - [x] zend-filter ([zend-filter PR #25](https://github.com/zendframework/zend-filter/pull/25) and [zend-mvc PR #117](https://github.com/zendframework/zend-mvc/pull/117))
 - [ ] zend-form
 - [x] zend-hydrator ([zend-hydrator PR #26](https://github.com/zendframework/zend-hydrator/pull/26) and [zend-mvc PR #120](https://github.com/zendframework/zend-mvc/pull/120))
-- [ ] zend-inputfilter (WIP by [@webit4me](https://github.com/webit4me))
+- [ ] zend-inputfilter ([zend-inputfilter PR #100](https://github.com/zendframework/zend-inputfilter/pull/100) and [zend-mvc PR #123](https://github.com/zendframework/zend-mvc/pull/123))
 - [x] zend-log ([zend-log PR #39](https://github.com/zendframework/zend-log/pull/39) and [zend-mvc PR #121](https://github.com/zendframework/zend-mvc/pull/121))
 - [x] zend-router
 - [ ] zend-session (factories are already in component; just needs config provider/module)
