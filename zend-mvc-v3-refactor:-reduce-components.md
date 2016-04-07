@@ -170,7 +170,7 @@ These include:
 - [x] zend-authentication (could also consider bringing in factories from zf-mvc-auth)
 - [x] zend-di (see [zend-servicemanager-di](https://github.com/zendframework/zend-servicemanager-di) and [PR #116](https://github.com/zendframework/zend-mvc/pull/116))
 - [x] zend-filter ([zend-filter PR #25](https://github.com/zendframework/zend-filter/pull/25) and [zend-mvc PR #117](https://github.com/zendframework/zend-mvc/pull/117))
-- [ ] zend-form (WIP by [@weierophinney](https://github.com/weierophinney))
+- [ ] zend-form ([zend-form PR #53](https://github.com/zendframework/zend-form/pull/53) and [zend-mvc PR #124](https://github.com/zendframework/zend-mvc/pull/124))
 - [x] zend-hydrator ([zend-hydrator PR #26](https://github.com/zendframework/zend-hydrator/pull/26) and [zend-mvc PR #120](https://github.com/zendframework/zend-mvc/pull/120))
 - [x] zend-inputfilter ([zend-inputfilter PR #100](https://github.com/zendframework/zend-inputfilter/pull/100) and [zend-mvc PR #123](https://github.com/zendframework/zend-mvc/pull/123))
 - [x] zend-log ([zend-log PR #39](https://github.com/zendframework/zend-log/pull/39) and [zend-mvc PR #121](https://github.com/zendframework/zend-mvc/pull/121))
