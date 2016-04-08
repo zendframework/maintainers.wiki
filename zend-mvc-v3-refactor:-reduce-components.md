@@ -174,7 +174,7 @@ These include:
 - [x] zend-hydrator ([zend-hydrator PR #26](https://github.com/zendframework/zend-hydrator/pull/26) and [zend-mvc PR #120](https://github.com/zendframework/zend-mvc/pull/120))
 - [x] zend-inputfilter ([zend-inputfilter PR #100](https://github.com/zendframework/zend-inputfilter/pull/100) and [zend-mvc PR #123](https://github.com/zendframework/zend-mvc/pull/123))
 - [x] zend-log ([zend-log PR #39](https://github.com/zendframework/zend-log/pull/39) and [zend-mvc PR #121](https://github.com/zendframework/zend-mvc/pull/121))
-- [ ] zend-navigation (HelperConfig is directly consumed by ViewHelperManagerFactory; defines factories; needs config provider and `Module` class) (WIP by [@weierophinnney](https://github.com/weierophinney))
+- [x] zend-navigation (HelperConfig is directly consumed by ViewHelperManagerFactory; defines factories; needs config provider and `Module` class) ([zend-navigation PR #26](https://github.com/zendframework/zend-navigation/pull/26) and [zend-mvc PR #125](https://github.com/zendframework/zend-mvc/pull/125))
 - [x] zend-router
 - [x] zend-serializer ([zend-serializer PR #14](https://github.com/zendframework/zend-serializer/pull/14) and [zend-mvc PR #119](https://github.com/zendframework/zend-mvc/pull/119))
 - [x] zend-uri (just remove from list; this is a dependency of zend-http anyways)
