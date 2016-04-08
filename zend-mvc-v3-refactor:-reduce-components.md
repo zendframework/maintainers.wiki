@@ -148,7 +148,7 @@ The following components are optional due to the fact that users may or may not 
 #### Tasks
 
 - [x] Reduce dependency list to those listed above. ([PR #115](https://github.com/zendframework/zend-mvc/pull/115))
-- [ ] Remove factories and artifacts not related to the components listed above.
+- [x] Remove factories and artifacts not related to the components listed above.
     - Predicated by the tasks in both the previous and next sections.
 
 ### Dependencies to remove
