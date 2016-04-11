@@ -183,9 +183,9 @@ These include:
 
 Interestingly, there are other components *not* currently in the `composer.json` that likely could stand the module treatment, too, due to their common appearance in applications:
 
-- [ ] zend-cache (already defines factories; add a config provider and `Module` class)
+- [ ] zend-cache (already defines factories; add a config provider and `Module` class) ([zend-cache PR #94](https://github.com/zendframework/zend-cache/pull/94))
 - [ ] zend-db (already defines factories; add config provider and `Module` class)
 - [ ] zend-ldap (currently has no factories, but should)
-- [ ] zend-mail (defines an SMTP protocol plugin manager)
+- [ ] zend-mail (defines an SMTP protocol plugin manager) (WIP by [@weierophinney](https://github.com/weierophinney))
 - [ ] zend-paginator (defines `AdapterPluginManager` and specific adapter factories, as well as `ScrollingStyle` plugin manager; needs config provider and `Module` class)
 - [ ] zend-session (factories are already in component; just needs config provider/module)
