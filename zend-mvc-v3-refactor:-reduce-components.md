@@ -1,16 +1,10 @@
+> ## COMPLETE!
+> 
+> This initiative is now complete! Many thanks to all who assisted!
+
 This page tracks development tasks for getting zend-mvc ready for a v3 release.  It is primarily targeted at reducing overall component dependencies to a small core; this will allow users to adopt only the components they need for their given application, and reduce initial overhead.
 
 Most components in zend-mvc are already optional. However, a huge number of factories exist within the component that actually initialize features from other components. These should be moved to the relevant components instead.
-
-> ## Help wanted!
-> 
-> We need help with these initiatives! If you are willing or able, please jump in! If you do, please do the following:
-> 
-> - Edit this page, and update the task with `(WIP by @yourGithubUsername)`
-> - When a pull request is ready, edit the page, and update the task with `([PR #XX](https://github.com/zendframework/COMPONENT/pull/XX))`
->
-> 
-> **DO NOT** mark tasks complete; we'll do that once we've reviewed and merged any pull requests you create.
 
 ## Component installer
 
@@ -183,8 +177,8 @@ These include:
 
 Interestingly, there are other components *not* currently in the `composer.json` that likely could stand the module treatment, too, due to their common appearance in applications:
 
-- [ ] zend-cache (already defines factories; add a config provider and `Module` class) ([zend-cache PR #94](https://github.com/zendframework/zend-cache/pull/94))
-- [ ] zend-db (already defines factories; add config provider and `Module` class) ([zend-db PR #96](https://github.com/zendframework/zend-db/pull/96))
+- [x] zend-cache (already defines factories; add a config provider and `Module` class) ([zend-cache PR #94](https://github.com/zendframework/zend-cache/pull/94))
+- [x] zend-db (already defines factories; add config provider and `Module` class) ([zend-db PR #96](https://github.com/zendframework/zend-db/pull/96))
 - [x] zend-mail (defines an SMTP protocol plugin manager) ([zend-mail PR #80](https://github.com/zendframework/zend-mail/pull/80))
 - [x] zend-paginator (defines `AdapterPluginManager` and specific adapter factories, as well as `ScrollingStyle` plugin manager; needs config provider and `Module` class) ([zend-paginator PR #19](https://github.com/zendframework/zend-paginator/pull/19))
 - [x] zend-session (factories are already in component; just needs config provider/module) ([zend-session PR #37](https://github.com/zendframework/zend-session/pull/37))
