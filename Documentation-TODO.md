@@ -1,0 +1,47 @@
+The following is a list of components for which documentation is not yet published.
+
+## Components to complete:
+
+- [ ] zend-authentication
+- [ ] zend-captcha
+- [ ] zend-db
+- [ ] zend-debug
+- [ ] zend-di
+- [ ] zend-diactoros
+- [ ] zend-dom
+- [ ] zend-escaper
+- [ ] zend-file
+- [ ] zend-form
+- [ ] zend-http
+- [ ] zend-i18n-resources
+- [ ] zend-inputfilter
+- [ ] zend-ldap
+- [ ] zend-loader
+- [ ] zend-mail
+- [ ] zend-math
+- [ ] zend-memory
+- [ ] zend-modulemanager
+- [ ] zend-navigation
+- [ ] zend-paginator
+- [ ] zend-permissions-rbac
+- [ ] zend-progressbar
+- [ ] zend-psr7bridge
+- [ ] zend-serializer
+- [ ] zend-server
+- [ ] zend-session
+- [ ] zend-stratigility
+- [ ] zend-test
+- [ ] zend-uri
+- [ ] zend-validator
+- [ ] zend-view
+
+## Tasks for each component
+
+- [ ] Rename documentation files to remove component-specific prefix (e.g., `zend.db.`).
+- [ ] Switch from Bookdown to MkDocs configuration (i.e., convert `doc/bookdown.json` into a valid `doc/mkdocs.yml` file; look at how other components accomplish this for ideas).
+- [ ] Edit documentation for formatting and content (there may already be pull requests for many of these tasks); ensure documentation is consistent between components!
+- [ ] Symlink `README.md` to `doc/book/index.md`.
+- [ ] Create a `doc/book/index.html` placeholder page (typically, copy and edit one from another component).
+- [ ] Add `doc/html/` and `zf-mkdoc-theme/` to the `.gitignore` file.
+- [ ] Update `.travis.yml` to add in the documentation automation; see other components for how this is done.
+- [ ] Submit a pull request with the changes.
