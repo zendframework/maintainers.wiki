@@ -1,3 +1,9 @@
+> ## Help wanted!
+>
+> We could use your help with these tasks! If you are able and/or willing to work on a component, edit this page and put your name by the component (bonus points if you link to your GitHub profile!).
+> 
+> When done, edit the page and provide a link to the pull request.
+
 The following is a list of components for which documentation is not yet published.
 
 ## Components to complete:
