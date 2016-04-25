@@ -9,7 +9,7 @@ The following is a list of components for which documentation is not yet publish
 ## Components to complete:
 
 - [ ] zend-authentication
-- [ ] zend-captcha
+- [ ] zend-captcha (WIP by @weierophinney)
 - [ ] zend-db
 - [ ] zend-debug
 - [ ] zend-di
