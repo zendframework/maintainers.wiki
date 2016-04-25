@@ -14,7 +14,7 @@ The following is a list of components for which documentation is not yet publish
 - [x] zend-debug ([PR #5](https://github.com/zendframework/zend-debug/pull/5))
 - [x] zend-di (@weierophinney)
 - [ ] zend-diactoros
-- [ ] zend-dom (WIP by @weierophinney)
+- [x] zend-dom (@weierophinney)
 - [ ] zend-escaper
 - [ ] zend-file
 - [ ] zend-form
