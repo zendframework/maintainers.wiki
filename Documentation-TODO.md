@@ -8,9 +8,9 @@ The following is a list of components for which documentation is not yet publish
 
 ## Components to complete:
 
-- [ ] zend-authentication (WIP by @weierophinney)
+- [x] zend-authentication ([PR #9](https://github.com/zendframework/zend-authentication/pull/9))
 - [x] zend-captcha (@weierophinney)
-- [ ] zend-db
+- [ ] zend-db (WIP by @weierophinney)
 - [x] zend-debug ([PR #5](https://github.com/zendframework/zend-debug/pull/5))
 - [x] zend-di (@weierophinney)
 - [ ] zend-diactoros
