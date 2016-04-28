@@ -16,8 +16,8 @@ The following is a list of components for which documentation is not yet publish
 - [x] zend-diactoros ([PR #170](https://github.com/zendframework/zend-diactoros/pull/170))
 - [x] zend-dom (@weierophinney)
 - [x] zend-escaper ([PR #13](https://github.com/zendframework/zend-escaper/pull/13))
-- [ ] zend-file (WIP by @weierophinney)
-- [ ] zend-form
+- [x] zend-file ([PR #25](https://github.com/zendframework/zend-file/pull/25))
+- [ ] zend-form (WIP by @weierophinney)
 - [ ] zend-http
 - [ ] zend-i18n-resources
 - [ ] zend-inputfilter
