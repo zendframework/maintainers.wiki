@@ -10,10 +10,10 @@ The following is a list of components for which documentation is not yet publish
 
 - [x] zend-authentication ([PR #9](https://github.com/zendframework/zend-authentication/pull/9))
 - [x] zend-captcha (@weierophinney)
-- [ ] zend-db (WIP by @weierophinney)
+- [x] zend-db ([PR #110](https://github.com/zendframework/zend-db/pull/110))
 - [x] zend-debug ([PR #5](https://github.com/zendframework/zend-debug/pull/5))
 - [x] zend-di (@weierophinney)
-- [ ] zend-diactoros
+- [ ] zend-diactoros (WIP by @weierophinney)
 - [x] zend-dom (@weierophinney)
 - [ ] zend-escaper
 - [ ] zend-file
