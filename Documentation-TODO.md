@@ -24,7 +24,7 @@ The following is a list of components for which documentation is not yet publish
 - [ ] zend-ldap
 - [ ] zend-loader
 - [ ] zend-mail
-- [ ] zend-math ([PR #20](https://github.com/zendframework/zend-math/pull/20))
+- [x] zend-math ([PR #20](https://github.com/zendframework/zend-math/pull/20))
 - [ ] zend-memory
 - [ ] zend-modulemanager
 - [ ] zend-navigation
