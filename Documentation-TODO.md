@@ -34,7 +34,7 @@ The following is a list of components for which documentation is not yet publish
 - [ ] zend-psr7bridge
 - [ ] zend-serializer
 - [ ] zend-server
-- [ ] zend-session
+- [ ] zend-session ([PR #40] (https://github.com/zendframework/zend-session/pull/40))
 - [ ] zend-stratigility
 - [ ] zend-test
 - [ ] zend-uri
