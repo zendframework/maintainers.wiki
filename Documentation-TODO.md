@@ -20,7 +20,7 @@ The following is a list of components for which documentation is not yet publish
 - [x] zend-form ([PR #70](https://github.com/zendframework/zend-form/pull/70))
 - [x] zend-http
 - [x] zend-i18n-resources ([PR #15](https://github.com/zendframework/zend-i18n-resources/pull/15))
-- [ ] zend-inputfilter (WIP by @weierophinney)
+- [ ] zend-inputfilter ([PR #105](https://github.com/zendframework/zend-inputfilter/pull/105))
 - [ ] zend-ldap
 - [ ] zend-loader
 - [ ] zend-mail
