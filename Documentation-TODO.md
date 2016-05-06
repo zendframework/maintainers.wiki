@@ -28,7 +28,7 @@ The following is a list of components for which documentation is not yet publish
 - [ ] zend-memory
 - [ ] zend-modulemanager
 - [ ] zend-navigation
-- [ ] zend-paginator
+- [ ] zend-paginator ([PR #20](https://github.com/zendframework/zend-paginator/pull/20))
 - [ ] zend-permissions-rbac
 - [ ] zend-progressbar
 - [ ] zend-psr7bridge
