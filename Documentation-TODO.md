@@ -39,7 +39,7 @@ The following is a list of components for which documentation is not yet publish
 - [ ] zend-test
 - [ ] zend-uri
 - [ ] zend-validator
-- [ ] zend-view
+- [ ] zend-view ([PR #59](https://github.com/zendframework/zend-view/pull/59))
 
 ## Tasks for each component
 
