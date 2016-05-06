@@ -26,7 +26,7 @@ The following is a list of components for which documentation is not yet publish
 - [ ] zend-mail (WIP by @weierophinney)
 - [x] zend-math ([PR #20](https://github.com/zendframework/zend-math/pull/20))
 - [ ] zend-memory
-- [ ] zend-modulemanager
+- [ ] zend-modulemanager ([PR #38](https://github.com/zendframework/zend-modulemanager/pull/38))
 - [ ] zend-navigation
 - [ ] zend-paginator ([PR #20](https://github.com/zendframework/zend-paginator/pull/20))
 - [ ] zend-permissions-rbac
