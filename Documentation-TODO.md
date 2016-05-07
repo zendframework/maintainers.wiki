@@ -33,7 +33,7 @@ The following is a list of components for which documentation is not yet publish
 - [ ] zend-progressbar ([PR #17](https://github.com/zendframework/zend-progressbar/pull/17))
 - [ ] zend-psr7bridge
 - [ ] zend-serializer
-- [ ] zend-server
+- [ ] zend-server ([PR #13](https://github.com/zendframework/zend-server/pull/13))
 - [ ] zend-session ([PR #40] (https://github.com/zendframework/zend-session/pull/40))
 - [ ] zend-stratigility
 - [ ] zend-test
