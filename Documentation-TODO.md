@@ -35,7 +35,7 @@ The following is a list of components for which documentation is not yet publish
 - [ ] zend-serializer
 - [ ] zend-server ([PR #13](https://github.com/zendframework/zend-server/pull/13))
 - [ ] zend-session ([PR #40] (https://github.com/zendframework/zend-session/pull/40))
-- [ ] zend-stratigility
+- [ ] zend-stratigility ([PR #38](https://github.com/zendframework/zend-stratigility/pull/58))
 - [ ] zend-test
 - [ ] zend-uri
 - [ ] zend-validator
