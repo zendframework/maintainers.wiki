@@ -23,7 +23,7 @@ The following is a list of components for which documentation is not yet publish
 - [x] zend-inputfilter ([PR #105](https://github.com/zendframework/zend-inputfilter/pull/105))
 - [ ] zend-ldap
 - [x] zend-loader ([PR #8](https://github.com/zendframework/zend-loader/pull/8))
-- [ ] zend-mail (WIP by @weierophinney)
+- [ ] zend-mail ([PR #88](https://github.com/zendframework/zend-mail/pull/88))
 - [x] zend-math ([PR #20](https://github.com/zendframework/zend-math/pull/20))
 - [ ] zend-memory
 - [ ] zend-modulemanager ([PR #38](https://github.com/zendframework/zend-modulemanager/pull/38))
