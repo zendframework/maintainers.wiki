@@ -36,7 +36,7 @@ The following is a list of components for which documentation is not yet publish
 - [ ] zend-server ([PR #13](https://github.com/zendframework/zend-server/pull/13))
 - [ ] zend-session ([PR #40] (https://github.com/zendframework/zend-session/pull/40))
 - [ ] zend-stratigility ([PR #38](https://github.com/zendframework/zend-stratigility/pull/58))
-- [ ] zend-test
+- [ ] zend-test ([PR #22](https://github.com/zendframework/zend-test/pull/22))
 - [ ] zend-uri
 - [ ] zend-validator
 - [ ] zend-view ([PR #59](https://github.com/zendframework/zend-view/pull/59))
