@@ -29,7 +29,7 @@ The following is a list of components for which documentation is not yet publish
 - [x] zend-modulemanager ([PR #38](https://github.com/zendframework/zend-modulemanager/pull/38))
 - [x] zend-navigation ([PR #27](https://github.com/zendframework/zend-navigation/pull/27))
 - [x] zend-paginator ([PR #20](https://github.com/zendframework/zend-paginator/pull/20))
-- [ ] zend-permissions-rbac ([PR #12](https://github.com/zendframework/zend-permissions-rbac/pull/12))
+- [x] zend-permissions-rbac ([PR #12](https://github.com/zendframework/zend-permissions-rbac/pull/12))
 - [ ] zend-progressbar ([PR #17](https://github.com/zendframework/zend-progressbar/pull/17))
 - [ ] zend-psr7bridge ([PR #8](https://github.com/zendframework/zend-psr7bridge/pull/8))
 - [ ] zend-serializer
