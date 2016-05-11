@@ -39,7 +39,7 @@ The following is a list of components for which documentation is not yet publish
 - [x] zend-stratigility ([PR #38](https://github.com/zendframework/zend-stratigility/pull/58))
 - [x] zend-test ([PR #22](https://github.com/zendframework/zend-test/pull/22))
 - [x] zend-uri ([PR #4](https://github.com/zendframework/zend-uri/pull/4))
-- [ ] zend-validator
+- [ ] zend-validator ([PR #79](https://github.com/zendframework/zend-validator/pull/79))
 - [ ] zend-view ([PR #59](https://github.com/zendframework/zend-view/pull/59))
 
 ## Tasks for each component
