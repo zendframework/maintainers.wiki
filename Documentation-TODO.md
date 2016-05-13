@@ -1,10 +1,10 @@
-> ## Help wanted!
+> ## Mission Complete!
 >
-> We could use your help with these tasks! If you are able and/or willing to work on a component, edit this page and put your name by the component (bonus points if you link to your GitHub profile!).
-> 
-> When done, edit the page and provide a link to the pull request.
+> Many thanks to all of you who helped us achieve this milestone!
+>
+> Our next task will be converting tutorials, which will require a new repository, and review of the material for both relevance and accuracy; we'll provide a new wiki page to track those tasks soon.
 
-The following is a list of components for which documentation is not yet published.
+~~The following is a list of components for which documentation is not yet published.~~
 
 ## Components to complete:
 
@@ -39,16 +39,16 @@ The following is a list of components for which documentation is not yet publish
 - [x] zend-stratigility ([PR #38](https://github.com/zendframework/zend-stratigility/pull/58))
 - [x] zend-test ([PR #22](https://github.com/zendframework/zend-test/pull/22))
 - [x] zend-uri ([PR #4](https://github.com/zendframework/zend-uri/pull/4))
-- [ ] zend-validator ([PR #79](https://github.com/zendframework/zend-validator/pull/79))
+- [x] zend-validator ([PR #79](https://github.com/zendframework/zend-validator/pull/79))
 - [x] zend-view ([PR #59](https://github.com/zendframework/zend-view/pull/59))
 
 ## Tasks for each component
 
-- [ ] Rename documentation files to remove component-specific prefix (e.g., `zend.db.`).
-- [ ] Switch from Bookdown to MkDocs configuration (i.e., convert `doc/bookdown.json` into a valid `doc/mkdocs.yml` file; look at how other components accomplish this for ideas).
-- [ ] Edit documentation for formatting and content (there may already be pull requests for many of these tasks); ensure documentation is consistent between components!
-- [ ] Symlink `README.md` to `doc/book/index.md`.
-- [ ] Create a `doc/book/index.html` placeholder page (typically, copy and edit one from another component).
-- [ ] Add `doc/html/` and `zf-mkdoc-theme/` to the `.gitignore` file.
-- [ ] Update `.travis.yml` to add in the documentation automation; see other components for how this is done.
-- [ ] Submit a pull request with the changes.
+- [x] Rename documentation files to remove component-specific prefix (e.g., `zend.db.`).
+- [x] Switch from Bookdown to MkDocs configuration (i.e., convert `doc/bookdown.json` into a valid `doc/mkdocs.yml` file; look at how other components accomplish this for ideas).
+- [x] Edit documentation for formatting and content (there may already be pull requests for many of these tasks); ensure documentation is consistent between components!
+- [x] Symlink `README.md` to `doc/book/index.md`.
+- [x] Create a `doc/book/index.html` placeholder page (typically, copy and edit one from another component).
+- [x] Add `doc/html/` and `zf-mkdoc-theme/` to the `.gitignore` file.
+- [x] Update `.travis.yml` to add in the documentation automation; see other components for how this is done.
+- [x] Submit a pull request with the changes.
