@@ -12,3 +12,9 @@ Tutorials need to be updated to follow the changes as presented in the [skeleton
 - Walking through the various optional packages prompts, and choosing sane defaults for the tutorial.
 - Demonstrating adding a component after development on a project starts.
 - Many factories and abstract factories no longer need to be manually enabled, due to addition of `Module` classes in components.
+
+Concrete tasks:
+
+- [ ] Create a new "tutorials" repository.
+- [ ] Port tutorials to the new repository, and convert documentation to Markdown.
+- [ ] Add Mkdocs configuration for the tutorials.
