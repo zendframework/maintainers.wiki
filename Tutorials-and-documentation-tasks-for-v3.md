@@ -15,6 +15,6 @@ Tutorials need to be updated to follow the changes as presented in the [skeleton
 
 Concrete tasks:
 
-- [ ] Create a new "tutorials" repository.
-- [ ] Port tutorials to the new repository, and convert documentation to Markdown.
-- [ ] Add Mkdocs configuration for the tutorials.
+- [x] Create a new "tutorials" repository.
+- [x] Port tutorials to the new repository, and convert documentation to Markdown.
+- [x] Add Mkdocs configuration for the tutorials.
